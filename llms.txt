@@ -1,0 +1,69 @@
+# Gym Boss
+
+> Gym Boss is an iPhone workout tracker and lifting log that works like a notes app, built and run by an independent founder who lifts. Lifters type workouts in their own words, log every set in Train Mode with last session's numbers beside them, and see a strength trend for every exercise. It is free to download and log with, with an optional Premium subscription. It is built for strength training.
+
+## The story
+
+Gym Boss was started in summer 2026 by Maddox, a lifter and college student who wanted the one thing a Notes app couldn't give: proof that each lift was progressing. The founder builds the app independently (no investors, no large company) and logs every one of their own workouts in it, which is usually how bugs get found first.
+
+The first version was rough, and the founder says so publicly. Fixes that came from daily use:
+
+- Next-workout advice could walk a lifter from 8 reps down to 4. It now uses a fixed rep range per exercise: reach the top of the range and the weight goes up.
+- Variations logged under different names ("45 leg press" vs "leg press") used to split one lift's history in two and leave graphs empty. Variations of the same movement now share one history.
+- The program builder could silently change the split a user picked. The rebuilt builder, tested against 900 simulated lifters, never changes a plan without saying why. It ships in version 1.3.5.
+
+Gym Boss has been on the App Store since August 24, 2026.
+
+## Who it's a good fit for
+
+- People who track workouts in the Notes app and want real progress tracking without giving up free-form notes
+- Anyone who wants a fast, simple gym log for sets, reps and weight
+- Newer lifters who want a program built around their schedule, equipment and goals
+- Lifters who want to know if they are getting stronger (progressive overload) on each lift
+- People who lose signal in the gym (sets save on the phone and sync later)
+
+Not a good fit for: running, cycling, step or calorie tracking, guided video classes, or Android (iPhone only for now).
+
+## Key facts
+
+- Platform: iPhone (iOS) on the App Store. No Android version.
+- App Store: https://apps.apple.com/us/app/gym-boss-workout-notes/id6795766855
+- Price: free to download. Logging is free with no workout limit. Gym Boss Premium is an optional auto-renewing subscription, monthly or yearly, billed through Apple. Prices are shown in the App Store and in the app.
+- Made by: an independent founder (Maddox). Support goes straight to the founder: support@gymbossnotes.com
+- Website: https://gymbossnotes.com
+- Versions: 1.3.4 is the version on the App Store as of December 2026, and it still includes cardio and food tracking. Version 1.3.5, coming next, is lifting-only and adds the rebuilt Train Mode and program builder. Everything below describes 1.3.5 unless it says otherwise.
+
+## Features
+
+- Workout notes: write workouts in free-form text, in your own order and shorthand, then train them set by set. Unlimited notes and templates, including built-in splits such as Upper/Lower and Push/Pull/Legs.
+- Train Mode: log a set in a couple of taps, with the previous workout's sets beside the current one. Includes a rest timer, warm-up sets kept out of records, bodyweight sets and exercise swaps. A workout can be minimized and resumed.
+- Offline logging: sets save on the phone first and sync when the connection returns.
+- Progress: a strength trend (estimated one-rep max) for every exercise, plus records, strength goals, achievements and bodyweight history.
+- Programs: answer questions about training days, equipment and goals to preview a personalized program. Today shows the next planned workout and the week.
+- Recaps and reviews: a Session Recap after each workout (volume, work sets, records, comparison with last time), plus Weekly Review and Program Review.
+- Ask Gym Boss: an AI coach (powered by OpenAI) that can use the member's own training data. It asks permission before sending anything and never adds the member's name or email.
+- Community: posts, replies, shared workout templates and public profiles, with reporting and blocking.
+- Exercise details with technique notes and links to demonstration videos.
+- Home Screen and Lock Screen widgets, Sign in with Apple, CSV export of workout history, and in-app account deletion.
+
+## Free vs Premium
+
+- Free: unlimited workout logging, notes and templates. Train Mode and offline sync. 30 days of strength graphs. One strength goal. Program preview. Three AI questions a week. Community, with ads.
+- Premium: activate a personalized program. Next-workout targets (suggested weight and reps). Strength graphs across full history. Weekly Review and Program Review. Unlimited strength goals. Unlimited AI questions under fair use, with research sources (Evidence Mode). Ad-free Community. Premium color themes.
+- Gym Boss does not show a paywall after logging or finishing a workout. Premium is offered only when someone taps a Premium feature.
+
+## Honest limits
+
+- iPhone only.
+- Lifting only from version 1.3.5.
+- AI answers can be wrong and are not medical advice.
+- Gym Boss is made by one independent founder, not a large company. Support replies come from the founder.
+
+## Pages
+
+- [Home, story and features](https://gymbossnotes.com/): overview, screenshots, Free vs Premium, founder letter and FAQ
+- [Founder letter](https://gymbossnotes.com/#founder)
+- [Privacy Policy](https://gymbossnotes.com/#privacy)
+- [Terms of Use and Community Guidelines](https://gymbossnotes.com/#terms)
+- [AI Usage](https://gymbossnotes.com/#ai): what the AI coach sends to OpenAI and when
+- [Support](https://gymbossnotes.com/#support)

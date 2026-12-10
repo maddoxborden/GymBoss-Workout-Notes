@@ -3,320 +3,476 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gym Boss — Your Training, Your Way</title>
-  <meta name="description" content="Gym Boss combines the flexibility of workout notes with the intelligence of a real training system — progression, AI coaching, nutrition, and cardio tracking in one app.">
+  <title>Gym Boss: The Lifting Log Built by a Lifter | iPhone Workout Tracker</title>
+  <meta name="description" content="Gym Boss is a workout tracker for iPhone that works like your notes app. Write workouts your way, log every set in Train Mode, see your strength trend for each lift, and follow a program built around your week. Free to download.">
+  <link rel="canonical" href="https://gymbossnotes.com/">
+  <meta name="apple-itunes-app" content="app-id=6795766855">
+  <meta name="theme-color" content="#14171B">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Gym Boss">
+  <meta property="og:url" content="https://gymbossnotes.com/">
+  <meta property="og:title" content="Gym Boss: know you're getting stronger">
+  <meta property="og:description" content="Write workouts your way, log every set, and see whether you're getting stronger. Free on the App Store.">
+  <meta property="og:image" content="https://gymbossnotes.com/assets/v2/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/icon-32.png">
   <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
-  <meta name="theme-color" content="#0c1014">
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/v2/site.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://gymbossnotes.com/#org",
+        "name": "Gym Boss",
+        "url": "https://gymbossnotes.com/",
+        "logo": "https://gymbossnotes.com/assets/icons/icon-512.png",
+        "description": "An independent, founder-built iPhone app for lifters. Built and maintained by its founder, Maddox, a lifter and college student who logs every workout in it.",
+        "foundingDate": "2026",
+        "email": "support@gymbossnotes.com",
+        "sameAs": [
+          "https://apps.apple.com/us/app/gym-boss-workout-notes/id6795766855",
+          "https://www.tiktok.com/@gym.boss.official"
+        ]
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://gymbossnotes.com/#app",
+        "name": "Gym Boss",
+        "alternateName": "Gym Boss: Workout Notes",
+        "operatingSystem": "iOS",
+        "applicationCategory": "HealthApplication",
+        "applicationSubCategory": "Workout tracker",
+        "description": "A workout tracker and lifting log for iPhone. Write workouts like notes, log sets in Train Mode, track strength for every lift, follow a personalized program, and ask an AI coach about your own training.",
+        "url": "https://gymbossnotes.com/",
+        "downloadUrl": "https://apps.apple.com/us/app/gym-boss-workout-notes/id6795766855",
+        "installUrl": "https://apps.apple.com/us/app/gym-boss-workout-notes/id6795766855",
+        "image": "https://gymbossnotes.com/assets/v2/og-image.png",
+        "publisher": { "@id": "https://gymbossnotes.com/#org" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free to download. Optional Gym Boss Premium subscription, monthly or yearly." },
+        "featureList": [
+          "Free-form workout notes and templates",
+          "Train Mode set logging with last session's numbers beside each set",
+          "Warm-up sets kept out of records",
+          "Offline logging that syncs later",
+          "Strength trend for every exercise (estimated one-rep max)",
+          "Personalized training programs built around your days and equipment",
+          "Session recap, Weekly Review and Program Review",
+          "Strength goals and achievements",
+          "Ask Gym Boss AI coach that uses your training history",
+          "Community posts and replies",
+          "Home Screen and Lock Screen widgets",
+          "Sign in with Apple",
+          "Workout history export to CSV"
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Is Gym Boss free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Logging workouts, unlimited notes and templates, Train Mode, Community, 30 days of strength graphs, one strength goal and three AI questions a week are free. Gym Boss Premium adds personalized programs, next-workout targets, full-history strength graphs, Weekly and Program Review, unlimited goals, more AI and an ad-free Community." } },
+          { "@type": "Question", "name": "Is Gym Boss on Android?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Gym Boss is available for iPhone on the App Store." } },
+          { "@type": "Question", "name": "Does Gym Boss work without signal?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Sets are saved on your phone first and sync when you are back online, so a dead zone in the gym does not lose a workout." } },
+          { "@type": "Question", "name": "Can I write my own workouts?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Gym Boss started as workout notes. Type a workout the way you would in a notes app, then train it set by set. You can also start from a built-in split or a program." } },
+          { "@type": "Question", "name": "Does Gym Boss track cardio or calories?", "acceptedAnswer": { "@type": "Answer", "text": "No. Gym Boss is built for lifting and strength training. It tracks sets, reps, weight, bodyweight and strength progress, not runs or food." } },
+          { "@type": "Question", "name": "Can I export my data?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can export your full workout history as a CSV file from Settings, and you can delete your account from inside the app." } }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="site-nav">
-    <nav class="site-nav-inner">
-      <a class="brand" href="#home"><span class="brand-badge">GB</span><span class="brand-word">Gym Boss</span></a>
-      <div class="navlinks">
-        <a href="/freshman15/">Flip the Freshman 15</a>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="/"><img src="/assets/icons/icon-192.png" alt="" width="34" height="34">Gym Boss</a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#story">Story</a>
+        <a href="#features">Features</a>
+        <a href="#plans">Free &amp; Premium</a>
+        <a href="#faq">FAQ</a>
+        <a href="#support">Support</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="https://apps.apple.com/us/app/gym-boss-workout-notes/id6795766855">Get the app</a>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Built by a lifter. Used every lift.</span>
+        <h1>Stop guessing. Know you're getting stronger.</h1>
+        <p class="lede">Gym Boss is the lifting log I built because my Notes app couldn't tell me if my bench was going up. Write workouts your way, log every set in two taps, and watch every lift trend.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://apps.apple.com/us/app/gym-boss-workout-notes/id6795766855">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.8.9-3.5.9-.7 0-1.9-.9-3.1-.8-1.6 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3.1.7c1.3 0 2.1-1.1 2.8-2.3.9-1.3 1.3-2.6 1.3-2.6s-2.5-1-2.5-3.8zM14.1 5.8c.6-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>
+            Download on the App Store
+          </a>
+          <a class="btn btn-ghost" href="#features">See how it works</a>
+        </div>
+        <p class="hero-note">Free for iPhone. Premium is optional.</p>
+      </div>
+      <div class="phones" aria-hidden="true">
+        <div class="phone"><img src="/assets/v2/screens/today.webp" width="585" height="1266" alt="" fetchpriority="high"></div>
+        <div class="phone"><img src="/assets/v2/screens/progress.webp" width="585" height="1266" alt=""></div>
+      </div>
+    </section>
+
+    <div class="proof" role="list">
+      <div role="listitem"><strong>Notes-first</strong><span>Type workouts like you already do</span></div>
+      <div role="listitem"><strong>Works offline</strong><span>Sets save on your phone, then sync</span></div>
+      <div role="listitem"><strong>Built for lifting</strong><span>Sets, reps, weight and strength</span></div>
+      <div role="listitem"><strong>Your data</strong><span>Export to CSV any time</span></div>
+    </div>
+
+    <section class="section" id="story">
+      <div class="center">
+        <span class="eyebrow">Why it exists</span>
+        <h2>Every lifter hits the same wall.</h2>
+      </div>
+      <div class="story">
+        <div class="story-step">
+          <span class="story-num">01</span>
+          <h3>You write it down.</h3>
+          <p>Bench 3×8. Rows. Curls. A Notes page per day, in your own shorthand. It works, until there are fifty of them.</p>
+        </div>
+        <div class="story-step">
+          <span class="story-num">02</span>
+          <h3>Then you can't answer the one question.</h3>
+          <p>Am I actually getting stronger? Scrolling old notes doesn't tell you. Form-filling apps make you give up the way you like to write.</p>
+        </div>
+        <div class="story-step">
+          <span class="story-num">03</span>
+          <h3>Gym Boss keeps the notes and adds the answer.</h3>
+          <p>Type the workout like you always have. Train it set by set with last time's numbers beside you. Every lift gets a trend line.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="feature">
+        <div class="feature-text">
+          <span class="eyebrow">Train Mode</span>
+          <h2>Beat last session, every session.</h2>
+          <p>Last time's numbers sit right beside the set you're about to do, so you always know what to beat. Log a set with two taps and keep moving.</p>
+          <ul class="ticks">
+            <li>Built-in rest timer</li>
+            <li>Minimize a workout and come back without losing your place</li>
+            <li>Mark warm-ups so they stay out of your records</li>
+            <li>Swap a lift when the equipment is taken</li>
+            <li>Bodyweight sets with no added weight</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="/assets/v2/screens/train-logged.webp" width="585" height="1266" loading="lazy" alt="Train Mode logging bench press, with the previous workout's sets shown above today's set"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="feature flip">
+        <div class="feature-text">
+          <span class="eyebrow">Workout notes</span>
+          <h2>Write it like a note. Train it like a program.</h2>
+          <p>No forms to fill in first. Type your workout the way you'd write it in your notes app, in your own order and shorthand. Gym Boss turns it into exercises and sets you can train.</p>
+          <ul class="ticks">
+            <li>Unlimited notes and templates, free</li>
+            <li>Start from a built-in split like Upper/Lower or PPL</li>
+            <li>Schedule workouts across your week</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="/assets/v2/screens/note.webp" width="585" height="1266" loading="lazy" alt="A workout note typed freely: bench press 3 by 8, push-ups, rack press"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="feature">
+        <div class="feature-text">
+          <span class="eyebrow">Progress</span>
+          <h2>See your strength climb.</h2>
+          <p>Every exercise gets a strength trend built from your estimated one-rep max, so you can see the direction, not just the last workout. Set a goal and see how far you have left.</p>
+          <ul class="ticks">
+            <li>Trend line for every lift you train</li>
+            <li>Strength goals, records and achievements</li>
+            <li>Bodyweight history alongside your lifts</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="/assets/v2/screens/progress.webp" width="585" height="1266" loading="lazy" alt="Strength progression chart showing estimated one-rep max rising from September to December"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="feature flip">
+        <div class="feature-text">
+          <span class="eyebrow">Programs</span>
+          <h2>A program built around your week.</h2>
+          <p>Answer a few questions about your days, equipment and goals, and preview a program made for you. Today always shows what's next.</p>
+          <ul class="ticks">
+            <li>Preview your program for free; activate it with Premium</li>
+            <li>Weekly schedule with credit for every workout</li>
+            <li>Program Review shows how the block went (Premium)</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="/assets/v2/screens/programs.webp" width="585" height="1266" loading="lazy" alt="Programs screen showing an active Foundations strength program and this week's schedule"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="feature">
+        <div class="feature-text">
+          <span class="eyebrow">Recaps</span>
+          <h2>Know what changed after every workout.</h2>
+          <p>Finish a workout and get a recap: volume, work sets, new records, and how each lift compares to last time. With Premium, Weekly Review puts the whole week in one place.</p>
+        </div>
+        <div class="phone"><img src="/assets/v2/screens/recap.webp" width="585" height="1266" loading="lazy" alt="Session Recap showing lifts, work sets, total volume, records and lift performance"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="feature flip">
+        <div class="feature-text">
+          <span class="eyebrow">Ask Gym Boss &amp; Community</span>
+          <h2>A coach that already knows your training.</h2>
+          <p>Ask Gym Boss AI a question and it can use your own training history, so you don't have to explain your split every time. It asks your permission first. Then share workouts and trade notes with other lifters in Community.</p>
+          <ul class="ticks">
+            <li>Three AI questions a week on the free plan</li>
+            <li>Report and block tools built into Community</li>
+            <li>You choose what your public profile shows</li>
+          </ul>
+        </div>
+        <div class="phone"><img src="/assets/v2/screens/community.webp" width="585" height="1266" loading="lazy" alt="Community feed with posts from other lifters and a shared workout template"></div>
+      </div>
+    </section>
+
+    <section class="section" id="founder">
+      <div class="founder">
+        <div class="founder-letter">
+          <span class="eyebrow">From the founder</span>
+          <h2>I'm Maddox. I lift, and I build Gym Boss myself.</h2>
+          <p>I started Gym Boss in the summer of 2026 because I wanted one thing my notes couldn't give me: proof I was progressing. I'm a college student, so it gets built between classes and lifts, and I log every one of my own workouts in it. That's how I find what's broken before you do.</p>
+          <p>The first version was rough, and I won't pretend otherwise. I shipped dozens of versions in its first week. Here's what using it every day taught me, and what I changed:</p>
+          <ul class="ticks">
+            <li>The next-workout advice could walk a lifter from 8 reps down to 4 and leave them there. Now every exercise has a fixed rep range: hit the top of it and the weight goes up.</li>
+            <li>13 of my own 58 exercises drew empty graphs, because "45 leg press" and "leg press" counted as different lifts. Now variations of the same movement share one history.</li>
+            <li>The program builder could quietly swap the split you picked. I ran 900 simulated lifters through it; the rebuilt version never changes your plan without telling you why. It ships in the next update.</li>
+          </ul>
+          <p>My promise: Gym Boss won't throw a paywall at you after a workout, logging is free with no limit, your history exports to CSV any time, and the AI only sees what you allow. If something's wrong, email <a href="mailto:support@gymbossnotes.com">support@gymbossnotes.com</a>. I read every message.</p>
+          <p class="signoff">— Maddox, founder</p>
+        </div>
+        <ol class="timeline" aria-label="Gym Boss timeline">
+          <li><strong>Summer 2026</strong><span>First version, built for my own lifting</span></li>
+          <li><strong>Aug 24, 2026</strong><span>Live on the App Store</span></li>
+          <li><strong>Fall 2026</strong><span>Rep ranges, one history per lift, offline-safe logging</span></li>
+          <li><strong>Next update</strong><span>Rebuilt Train Mode, smarter programs, lifting-only focus</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section center" id="plans">
+      <span class="eyebrow">Free &amp; Premium</span>
+      <h2>Free records it. Premium coaches it.</h2>
+      <p style="max-width:52ch;margin-top:16px">Everything you need to log and train is free, with no limit on workouts. Premium adds the parts that read your training and tell you what to do next.</p>
+      <div class="plans" style="text-align:left">
+        <div class="plan">
+          <h3>Free</h3>
+          <p>For logging every workout.</p>
+          <ul class="ticks">
+            <li>Unlimited workout notes, templates and logging</li>
+            <li>Train Mode, rest timer and offline sync</li>
+            <li>30 days of strength graphs</li>
+            <li>One strength goal</li>
+            <li>Program preview</li>
+            <li>Three AI questions a week</li>
+            <li>Community (with ads)</li>
+          </ul>
+        </div>
+        <div class="plan premium">
+          <h3>Premium</h3>
+          <p>For training with a plan.</p>
+          <ul class="ticks">
+            <li>Activate your personalized program</li>
+            <li>Next-workout targets for every lift</li>
+            <li>Strength graphs across your full history</li>
+            <li>Weekly Review and Program Review</li>
+            <li>Unlimited strength goals</li>
+            <li>Unlimited AI questions (fair use), with research sources</li>
+            <li>Ad-free Community and Premium themes</li>
+          </ul>
+          <p class="plan-note">Monthly or yearly, billed through the App Store. The price is shown in the app before you buy.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="center">
+        <span class="eyebrow">FAQ</span>
+        <h2>Questions lifters ask</h2>
+      </div>
+      <div class="faq">
+        <details><summary>Is Gym Boss free?</summary><p>Yes. Logging workouts, unlimited notes and templates, Train Mode, Community, 30 days of strength graphs, one strength goal and three AI questions a week are free. Gym Boss Premium is optional and adds personalized programs, next-workout targets, full-history graphs, reviews, unlimited goals, more AI and an ad-free Community.</p></details>
+        <details><summary>Who makes Gym Boss?</summary><p>Maddox, an independent founder who lifts. No investors and no big company behind it. Every feature gets used in the founder's own training first, and support emails go straight to Maddox.</p></details>
+        <details><summary>Who is Gym Boss for?</summary><p>Anyone who lifts and wants to know if they're progressing: people who track workouts in the Notes app, beginners who want a simple program, and experienced lifters who want clean numbers for every lift.</p></details>
+        <details><summary>Does it work without signal?</summary><p>Yes. Sets are saved on your phone first and sync when you're back online, so a dead zone in the gym won't lose a workout.</p></details>
+        <details><summary>Is Gym Boss on Android?</summary><p>Not yet. Gym Boss is available for iPhone on the App Store.</p></details>
+        <details><summary>Does it track cardio or calories?</summary><p>Not going forward. Starting with version 1.3.5, Gym Boss is lifting-only: sets, reps, weight, bodyweight and strength progress. Version 1.3.4 and earlier also had cardio and food tracking; anything you logged there stays in your account, and you can email us for a copy.</p></details>
+        <details><summary>What does the AI see?</summary><p>Only what you allow. Before the first question, Gym Boss shows exactly what it sends to OpenAI and asks for your permission. It never adds your name or email address, and you can turn AI off in Settings. Details are in the <a href="#ai">AI Usage</a> section below.</p></details>
+        <details><summary>Can I get my data out?</summary><p>Yes. Export your full workout history as a CSV file from Settings. You can also delete your account and its data from inside the app.</p></details>
+      </div>
+    </section>
+
+    <section class="final center">
+      <img src="/assets/icons/icon-192.png" alt="" width="96" height="96">
+      <h2>Your next PR deserves proof.</h2>
+      <p>Free on iPhone. Bring your notes, log your sets, and watch every lift trend up. Built by a lifter who uses it every session.</p>
+      <a class="btn btn-primary" href="https://apps.apple.com/us/app/gym-boss-workout-notes/id6795766855">Download on the App Store</a>
+    </section>
+
+    <nav class="legal-index" aria-label="Legal">
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#terms">Terms of Use</a>
+      <a href="#community-guidelines">Community Guidelines</a>
+      <a href="#ai">AI Usage</a>
+      <a href="#support">Support</a>
+    </nav>
+
+    <!-- ===================== LEGAL =====================
+         Anchors #privacy, #terms, #ai and #support are linked from the app and
+         the App Store listing. Keep them. -->
+
+    <section class="legal" id="privacy">
+      <h2>Privacy Policy</h2>
+      <p class="updated">Last updated: December 9, 2026</p>
+
+      <h3>Who we are</h3>
+      <p>Gym Boss is a workout tracking app for iPhone. In this policy, "we" means the Gym Boss team. Questions go to <a href="mailto:support@gymbossnotes.com">support@gymbossnotes.com</a>.</p>
+
+      <h3>What we collect</h3>
+      <ul>
+        <li><strong>Account details:</strong> your email address, or the name and email Apple shares if you use Sign in with Apple (which can be a private relay address).</li>
+        <li><strong>Training data you enter:</strong> workout notes, exercises, sets, reps, weights, effort, schedules, programs, goals, bodyweight entries and training preferences such as experience level and equipment.</li>
+        <li><strong>Community content:</strong> your public handle and profile, posts, replies, saved posts, votes, reports and blocks.</li>
+        <li><strong>AI conversations:</strong> questions you ask Ask Gym Boss and the answers, plus a summary Gym Boss keeps of past chats for Premium coaching.</li>
+        <li><strong>Purchase status:</strong> whether you have Premium. Apple processes payments; we never see your card number.</li>
+        <li><strong>App diagnostics and usage:</strong> crash reports and product usage events, described below.</li>
+      </ul>
+
+      <h3>Community</h3>
+      <p>Posts, replies and your public profile can be seen by other Gym Boss members. You choose what your public profile shows. You can report any post or reply and block any member. Posts reported by several members are hidden automatically, and we review reports and remove content or members that break the <a href="#community-guidelines">Community Guidelines</a>.</p>
+
+      <h3>AI processing</h3>
+      <p>Ask Gym Boss and recap insights use OpenAI to write answers. Before your first AI request, the app shows exactly what will be sent and asks for your permission. Depending on the feature and your plan, this can include your question and recent chat, the workout note you have open, your training preferences, logged sets and strength trends, recent bodyweight entries, and recap totals. We do not add your name or email address, but anything you type into a note or question is sent as written. You can withdraw permission at any time in Settings under Community and privacy. See <a href="#ai">AI Usage</a>.</p>
+
+      <h3>Advertising</h3>
+      <p>Free accounts may see banner ads in Community. Ads are served by Google AdMob and requested as non-personalized ads. Google may still collect device and usage information, such as an approximate location from your IP address and ad interaction data, to deliver and measure ads and prevent fraud. Where the law requires it, such as in the European Economic Area and the UK, the app asks for your consent before any ad loads, and you can change that choice in Settings. Gym Boss does not track you across other companies' apps or websites. Premium members do not see ads. Google's use of data is described at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
+
+      <h3>Service providers</h3>
+      <ul>
+        <li><strong>Supabase</strong> stores your account and training data.</li>
+        <li><strong>RevenueCat</strong> receives your subscription status so Premium unlocks on your account.</li>
+        <li><strong>OpenAI</strong> processes AI requests you allow. Under OpenAI's API terms, this content is not used to train its models, though OpenAI may keep it for a limited time for abuse monitoring.</li>
+        <li><strong>Sentry</strong> receives crash and error reports, which may include device and app state but not your name or email address.</li>
+        <li><strong>PostHog</strong> receives product usage events, such as which features are used and app version, linked to an internal user ID. We do not send workout notes, AI conversations, bodyweight values, weights or reps, names or email addresses to PostHog.</li>
+        <li><strong>Google AdMob</strong> serves ads to free accounts, as described above.</li>
+        <li><strong>Resend</strong> sends verification emails for campus challenges you choose to join.</li>
+      </ul>
+
+      <h3>Campus challenges</h3>
+      <p>If you join a campus challenge, you may verify a school email address. We use it only to confirm eligibility, and we keep a one-way hash of the verification code, never the code itself. Team standings show totals only, with no names or workout details.</p>
+
+      <h3>Features in earlier versions</h3>
+      <p>Versions 1.3.4 and earlier included cardio tracking with GPS routes, nutrition logging, barcode scanning and Premium meal photo estimates. These used location, camera and photo access only when you started those features. Version 1.3.5 and later no longer ask for location, camera or photo access. Cardio, route and food entries you saved earlier remain in your account until you delete them or your account, and you can email us for a copy. Meal photos sent for estimates were not stored.</p>
+
+      <h3>Your choices and deletion</h3>
+      <p>You can edit or delete your workouts, notes and posts at any time, export your workout history as a CSV file from Settings, turn off AI and change ad consent in Settings, and permanently delete your account from Profile &gt; Settings &gt; Account and security. Deleting your account removes your account and its data from our live database. Backups may keep deleted data for a limited period before they cycle out.</p>
+
+      <h3>Children</h3>
+      <p>Gym Boss is not directed to children under 13, and we do not knowingly collect personal information from anyone under 13. If we learn that we have, we will delete it. Contact <a href="mailto:support@gymbossnotes.com">support@gymbossnotes.com</a>.</p>
+
+      <h3>Changes</h3>
+      <p>We will update this page when our practices change and show the date at the top.</p>
+    </section>
+
+    <section class="legal" id="terms">
+      <h2>Terms of Use</h2>
+      <p class="updated">Last updated: December 9, 2026</p>
+
+      <h3>Using Gym Boss</h3>
+      <p>Gym Boss is a personal strength training and workout tracking app. You must be at least 13 years old to use it, and if you are under the age of majority where you live, you may use it only with a parent or guardian's involvement. You are responsible for keeping your account secure. Don't misuse the app, including trying to access another person's data, disrupting the service, or using it for anything unlawful.</p>
+
+      <h3>Subscriptions</h3>
+      <p>Gym Boss Premium is an auto-renewing subscription, monthly or yearly, billed through your Apple ID. The price is shown before you buy. It renews automatically unless you cancel at least 24 hours before the end of the current period in your App Store account settings. Free trials, where offered, convert to a paid subscription unless canceled before they end. We cannot cancel or refund a subscription for you; refunds are handled by Apple.</p>
+
+      <h3>Your content</h3>
+      <p>You own the workout notes, training data and other content you create. You give us the limited right to store and process it to run Gym Boss, including sending content to our AI provider when you allow it. When you post in Community, you also give us a non-exclusive, royalty-free license to display that post to other members and in the app until you delete it.</p>
+
+      <h3 id="community-guidelines">Community Guidelines</h3>
+      <p>Community is for lifters helping lifters. We have no tolerance for objectionable content or abusive users. You agree not to post:</p>
+      <ul>
+        <li>harassment, bullying, threats or hate based on any personal characteristic</li>
+        <li>sexual content, nudity or anything involving minors</li>
+        <li>content that encourages self-harm, eating disorders, or dangerous or illegal drug use</li>
+        <li>spam, scams, advertising or impersonation</li>
+        <li>other people's private information</li>
+        <li>anything illegal or that infringes someone else's rights</li>
+      </ul>
+      <p>You must agree to these guidelines before posting. Members can report posts and replies and block other members. We review reports, remove content that breaks these rules, and may suspend or remove accounts that do. Report a problem in the app or at <a href="mailto:support@gymbossnotes.com">support@gymbossnotes.com</a>.</p>
+
+      <h3>Health disclaimer</h3>
+      <p>Gym Boss, including anything its AI features generate, provides general fitness information only. It is not medical or professional advice and does not create a doctor-patient or trainer-client relationship. Talk to a qualified professional before making significant changes to your training, especially if you have an injury or a medical condition, or are pregnant. Stop and get help if you feel pain, dizziness or chest pain.</p>
+
+      <h3>Limitation of liability</h3>
+      <p>Gym Boss is provided "as is," without warranties of any kind. To the fullest extent permitted by law, we are not liable for any indirect, incidental or consequential damages arising from your use of the app.</p>
+
+      <h3>Dispute resolution</h3>
+      <p>You and Gym Boss agree to resolve any dispute arising from these Terms or your use of the app through binding individual arbitration under the Federal Arbitration Act, rather than in court, except that either party may bring a qualifying claim in small claims court. Arbitration proceeds on an individual basis only, not as a class, collective or representative action. You may opt out of this arbitration agreement by emailing <a href="mailto:support@gymbossnotes.com">support@gymbossnotes.com</a> within 30 days of first agreeing to these Terms.</p>
+
+      <h3>Apple</h3>
+      <p>These Terms are between you and Gym Boss, not Apple. Apple's standard Licensed Application End User License Agreement also applies to your use of the app.</p>
+
+      <h3>Changes</h3>
+      <p>We may update these Terms. Continuing to use Gym Boss after a change means you accept the updated Terms. Questions: <a href="mailto:support@gymbossnotes.com">support@gymbossnotes.com</a>.</p>
+    </section>
+
+    <section class="legal" id="ai">
+      <h2>AI Usage</h2>
+      <p class="updated">Last updated: December 9, 2026</p>
+      <p>Gym Boss uses OpenAI models for Ask Gym Boss answers and recap insights. These answers are generated automatically and are not reviewed by a person before you see them.</p>
+      <p>Nothing is sent until you agree on the permission screen, which lists what each feature sends. When you ask a question, that includes your question and recent chat, the workout note you have open, and your training preferences. With Premium it can also include your logged sets and strength trends, bodyweight entries from the last two weeks, older cardio or food entries from the last two weeks if your account still has any, and your past Ask Gym Boss chats. With Evidence Mode on, OpenAI also searches research websites to answer. Recap insights send workout, training day and set totals and your bodyweight change.</p>
+      <p>We do not add your name, email address or payment details. You can turn AI off in Settings under Community and privacy.</p>
+      <p>AI answers can be wrong or incomplete and are not medical or professional advice. If something hurts or feels wrong, stop and get appropriate help.</p>
+    </section>
+
+    <section class="legal" id="support">
+      <h2>Support</h2>
+      <p style="margin-top:14px">Found a bug, need help, or want a feature? Email <a href="mailto:support@gymbossnotes.com">support@gymbossnotes.com</a>. We read every message.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2026 Gym Boss</span>
+      <nav aria-label="Footer">
         <a href="#privacy">Privacy</a>
         <a href="#terms">Terms</a>
         <a href="#support">Support</a>
-      </div>
-    </nav>
-  </header>
-
-  <div class="wrap">
-
-    <!-- 1. HERO -->
-    <section class="hero" id="home">
-      <div>
-        <h1>Your training.<br>Your way.</h1>
-        <p class="lede">Gym Boss combines the flexibility of workout notes with the intelligence of a real training system — progression, AI coaching, nutrition, and cardio tracking, all in one place.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="https://apps.apple.com/us/app/gym-boss-workout-notes/id6795766855" target="_blank" rel="noopener">Download on the App Store</a>
-          <a class="btn btn-secondary" href="/freshman15/">Flip the Freshman 15 →</a>
-        </div>
-      </div>
-      <div class="device-frame">
-        <div class="screen-mask">
-          <img class="real-app-screen" src="assets/screenshots/today.png" alt="Gym Boss Today screen — weigh-in, food log, and this week's training at a glance" loading="eager">
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. WORKOUT NOTES -->
-    <section class="section section-snug" id="notes">
-      <div class="split">
-        <div>
-          <span class="eyebrow">Workout Notes</span>
-          <h2>Train your way, on notes you'll actually use</h2>
-          <p>Log a workout exactly the way you'd write it down — your own shorthand, your own order, free-form text. Gym Boss reads it and turns it into structured sets, reps, and weight, without forcing you into a rigid form first.</p>
-        </div>
-        <div class="device-frame split-media">
-          <div class="screen-mask" style="aspect-ratio: 920 / 2000;">
-            <img class="real-app-screen" src="assets/screenshots/workout-notes.png" alt="A real Gym Boss workout note, typed freeform and ready to start" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. NEXT WORKOUT -->
-    <section class="section section-snug" id="next-workout">
-      <div class="split reverse">
-        <div>
-          <span class="eyebrow">Next Workout</span>
-          <h2>Gym Boss remembers your training so you don't have to</h2>
-          <p>Every confirmed set becomes part of your history. Gym Boss tracks what you lifted, when, and how it went, then tells you what to target next — a rep, a few more pounds, or simply repeat what worked. No spreadsheet, no guessing.</p>
-        </div>
-        <div class="device-frame split-media">
-          <!-- Cropped to just the Next Workout card — the full screenshot has
-               a stray note fragment and a lot of dead space above/below it.
-               object-fit: cover only crops here, it never stretches. -->
-          <div class="screen-mask crop-window" style="aspect-ratio: 1242 / 1450;">
-            <img class="real-app-screen" src="assets/screenshots/next-workout.png" alt="Gym Boss Next Workout card showing a targeted weight and rep recommendation" style="object-position: center 44%;" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. ASK GYM BOSS -->
-    <section class="section section-snug" id="ask-gym-boss">
-      <div class="split">
-        <div>
-          <span class="eyebrow">Ask Gym Boss</span>
-          <h2>A coach that already knows your training</h2>
-          <p>Ask a real question and get an answer that already accounts for your history — no re-explaining your split, your goals, or last week's session every time. Gym Boss's AI coaching reads your actual training data, not a blank chat window.</p>
-        </div>
-        <div class="device-frame split-media">
-          <div class="screen-mask" style="aspect-ratio: 1206 / 2622;">
-            <img class="real-app-screen" src="assets/screenshots/ask-gym-boss.png" alt="Ask Gym Boss chat generating a real upper-body workout from a real conversation" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. PROGRESS -->
-    <section class="section section-snug" id="progress">
-      <div class="split reverse">
-        <div>
-          <span class="eyebrow">Progress</span>
-          <h2>See your training take shape</h2>
-          <p>A visual map of every muscle group you've trained, strength trends over time, and the numbers that show real progress — not just a log of what happened.</p>
-        </div>
-        <div class="split-media">
-          <div class="device-frame">
-            <div class="screen-mask" style="aspect-ratio: 920 / 2000;">
-              <img class="real-app-screen" src="assets/screenshots/progress.png" alt="Gym Boss Progress screen showing the front strength body map" loading="lazy">
-            </div>
-          </div>
-          <div class="thumb-row">
-            <div>
-              <div class="device-frame thumb">
-                <div class="screen-mask" style="aspect-ratio: 1206 / 2622;">
-                  <img class="real-app-screen" src="assets/screenshots/progress-back.png" alt="Gym Boss Progress screen showing the back strength body map" loading="lazy">
-                </div>
-              </div>
-              <div class="thumb-caption">Back</div>
-            </div>
-            <div>
-              <div class="device-frame thumb">
-                <div class="screen-mask" style="aspect-ratio: 920 / 2000;">
-                  <img class="real-app-screen" src="assets/screenshots/progress-analytics.png" alt="Gym Boss strength trend for one exercise, showing estimated 1RM rising over four weeks" loading="lazy">
-                </div>
-              </div>
-              <div class="thumb-caption">Trends</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. NUTRITION -->
-    <section class="section" id="nutrition">
-      <div class="split">
-        <div>
-          <span class="eyebrow">Nutrition</span>
-          <h2>Macros without the manual math</h2>
-          <p>Write what you ate in plain language or scan a barcode — Gym Boss estimates calories and macros and keeps a running picture of your day against your own daily targets.</p>
-        </div>
-        <div class="split-media">
-          <div class="device-frame">
-            <div class="screen-mask" style="aspect-ratio: 920 / 2000;">
-              <img class="real-app-screen" src="assets/screenshots/nutrition-main.png" alt="Gym Boss daily nutrition targets and today's logged food" loading="lazy">
-            </div>
-          </div>
-          <div class="thumb-row" style="justify-content:center;">
-            <div>
-              <div class="device-frame thumb">
-                <div class="screen-mask" style="aspect-ratio: 1206 / 2622;">
-                  <img class="real-app-screen" src="assets/screenshots/nutrition-secondary.png" alt="Gym Boss food notebook with barcode scanning" loading="lazy">
-                </div>
-              </div>
-              <div class="thumb-caption">Barcode &amp; food notebook</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 7. CARDIO -->
-    <section class="section" id="cardio">
-      <div class="split reverse">
-        <div>
-          <span class="eyebrow">Cardio</span>
-          <h2>Every run and ride, tracked</h2>
-          <p>Live GPS tracking for outdoor runs and walks, or log treadmill and indoor sessions manually — distance, pace, and calories, alongside your lifts.</p>
-        </div>
-        <div class="device-frame split-media">
-          <div class="screen-mask" style="aspect-ratio: 920 / 2000;">
-            <img class="real-app-screen" src="assets/screenshots/cardio.png" alt="Gym Boss cardio screen with live GPS ready, and run, walk, ride and treadmill modes" loading="lazy">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. RECAPS -->
-    <section class="section-tight center" id="recaps" style="border-bottom: 1px solid var(--border);">
-      <span class="eyebrow">Training Intelligence</span>
-      <h2 style="font-size:clamp(1.6rem,3vw,2.1rem); max-width:34ch; margin:0 auto 12px;">Weeks of training, turned into a clear recap</h2>
-      <p style="max-width:50ch; margin:0 auto; font-size:1rem;">What's trending, what's been consistent, and where real progress is happening — summarized automatically, not buried in a log.</p>
-    </section>
-
-    <!-- 9. PREMIUM -->
-    <section class="section" id="premium">
-      <div class="section-head center" style="margin:0 auto 48px;">
-        <span class="eyebrow">Premium</span>
-        <h2>Free records it. Premium understands it.</h2>
-        <p>Every Gym Boss account tracks workouts, cardio, and nutrition. Premium adds personalized next-session targets built from your real training history, AI coaching that remembers your goals across sessions, and deeper, research-backed answers to training questions.</p>
-      </div>
-      <div class="premium-crop">
-        <div class="crop-mask">
-          <img src="assets/screenshots/ask-gym-boss.png" alt="Real Gym Boss Premium feature — saved past conversations in Ask Gym Boss" loading="lazy">
-        </div>
-      </div>
-      <div class="center" style="margin-top:24px;">
-        <a class="btn btn-secondary" href="https://apps.apple.com/us/app/gym-boss-workout-notes/id6795766855" target="_blank" rel="noopener">See plans in the app</a>
-      </div>
-    </section>
-
-    <!-- 10. FINAL CTA -->
-    <section class="section section-tight center">
-      <h2 style="font-size:clamp(1.8rem,4vw,2.6rem); margin-bottom:16px;">Your training. Your way.</h2>
-      <p style="max-width:44ch; margin:0 auto 28px; font-size:1.05rem;">Download Gym Boss and start training with a system that actually knows what you did.</p>
-      <a class="btn btn-primary" href="https://apps.apple.com/us/app/gym-boss-workout-notes/id6795766855" target="_blank" rel="noopener">Download on the App Store</a>
-    </section>
-
-    <!-- ============ LEGAL (content unchanged, anchors preserved) ============ -->
-
-    <section class="section legal-section" id="privacy">
-      <h2>Privacy Policy</h2>
-      <p class="legal-updated">Last updated: September 6, 2026</p>
-
-      <h3>Camera and Photo Access</h3>
-      <p>We may request access to your device's camera and photo library. Camera access is used to scan food barcodes and, if you choose, to photograph a meal for a Premium photo estimate. Photo library access is used only for images you explicitly select, such as a meal photo or a shareable cardio route card. We never browse, scan, or upload your photo library in the background — only the specific images you choose in the moment.</p>
-
-      <h3>Meal Photo Estimates</h3>
-      <p>Photo estimates are a Premium feature you start deliberately. When you take or select a meal photo and request an estimate, that image is sent from your device to our servers and then on to our AI provider, OpenAI, which analyzes it and returns an estimated list of foods with calories and macros.</p>
-
-      <p>We do not store the photo itself. The image is passed through for analysis and is not written to any photo storage, and it is never attached to your workout logs, food history, or profile.</p>
-
-      <p>What we hold on to is the text estimate that comes back, and only for as long as it is useful to you. If you save the estimate, it becomes ordinary food entries that you own and can edit or delete, and the estimate text is discarded in the same moment. If you don't save it, it is cleared automatically — within about 25 hours at the outside. Alongside it we briefly keep a one-way fingerprint of the image, so that retrying a request cannot charge you twice or create a duplicate entry. That fingerprint cannot be turned back into your photo, and it is discarded at the same moment as the estimate text.</p>
-
-      <p>What remains afterwards is a small technical record of the request itself — when it happened, whether it succeeded, and what it cost us to run — with nothing derived from the image in it. That record is kept while your account exists and is removed when you delete your account.</p>
-
-      <p>Under OpenAI's API terms, content sent through the API is not used to train its models. OpenAI does, however, retain API request data for a limited period — currently up to 30 days — for abuse monitoring under its own policies, so we cannot promise that your photo is discarded the instant it is analyzed. If you would rather no image ever leave your device, simply don't use photo estimates — every nutrition feature in Gym Boss remains available through barcode scanning, search, and text entry.</p>
-
-      <h3>Geolocation and Background Location</h3>
-      <p>We may request access or permission to track location-based information from your mobile device, either continuously (in the background) or while you are actively using the application. This data is specifically collected to track your cardio routes, distance, and pace, even when your device is locked or the app is minimized.</p>
-
-      <h3>Personal Data Collection and Deletion</h3>
-      <p>To provide our core features, we collect information you voluntarily provide, including account details, workout logs, and nutrition history. You may permanently delete your account and all associated personal data at any time directly within the application's settings menu.</p>
-
-      <h3>AI Processing</h3>
-      <p>When you use "Ask Gym Boss" or get a nutrition estimate, the text of your workout notes, food notes, or questions is sent to our AI provider, OpenAI, to generate a response. If you request a meal photo estimate, the photo you selected is sent as well. We do not send your email address, precise identity, or payment information to OpenAI. See <a href="#ai">AI Usage</a> for more detail.</p>
-
-      <h3>Crash Diagnostics and Error Reporting</h3>
-      <p>Gym Boss uses Sentry, a crash and error reporting service, to help us detect and fix app crashes and errors. Crash reports may include device and app state information at the time of the crash, but are not linked to your name, email address, or account identity, and are never used for advertising or tracking.</p>
-
-      <h3>Analytics</h3>
-<p>We use PostHog, a product analytics service, to understand how users interact with Gym Boss and to improve app performance and features. We may collect product interaction information such as whether certain features are used, app version information, and performance timing data. Gym Boss may associate these analytics events with an internal user identifier.</p>
-
-<p>We do not send workout notes, AI conversations, nutrition descriptions, bodyweight values, exercise weights or repetitions, names, or email addresses to PostHog for product analytics.</p>
-
-<p>We do not use PostHog data for cross-app advertising or tracking.</p>
-
-<h3>Purchases and Subscriptions</h3>
-      <p>If you subscribe to Gym Boss Premium, your purchase is processed by Apple or Google directly — we never see or store your card number. Your subscription status is shared with our payments partner, RevenueCat, so the app can unlock Premium features on your account.</p>
-
-      <h3>Data Retention</h3>
-      <p>We keep your data for as long as your account is active. Deleting your account through the app removes your profile, workouts, food entries, weigh-ins, and saved AI conversations from our live database. Routine database backups may retain deleted data for a limited additional period before they are cycled out.</p>
-
-      <h3>Children's Privacy</h3>
-      <p>Gym Boss is not directed to children under 13, and we do not knowingly collect personal information from anyone under 13. If we become aware that we have collected personal information from a child under 13, we will delete it. Contact us at <a href="mailto:support@gymbossnotes.com">support@gymbossnotes.com</a> if you believe we have inadvertently collected such information.</p>
-
-      <p>Contact for privacy questions: <a href="mailto:support@gymbossnotes.com">support@gymbossnotes.com</a></p>
-    </section>
-
-    <section class="section legal-section" id="terms">
-      <h2>Terms of Service</h2>
-      <p class="legal-updated">Last updated: September 6, 2026</p>
-
-      <h3>Using Gym Boss</h3>
-      <p>Gym Boss is a personal fitness, nutrition, and cardio tracking app. You must be able to form a binding contract to use it, and you're responsible for keeping your account credentials secure. You agree not to misuse the app — including attempting to access another user's data, disrupting the service, or using it for any unlawful purpose.</p>
-
-      <p>You must be at least 13 years old to use Gym Boss. If you are under the age of majority in your jurisdiction, you may only use Gym Boss with a parent or guardian's involvement.</p>
-
-      <h3>Subscriptions</h3>
-      <p>Gym Boss Premium is an auto-renewing subscription billed through the Apple App Store or Google Play. It renews automatically at the end of each billing period unless you cancel at least 24 hours before renewal, through your Apple ID or Google Play account settings — we cannot cancel or refund a subscription on your behalf. Pricing and duration (monthly or annual) are shown before purchase.</p>
-
-      <h3>Your Content</h3>
-      <p>You own the workout notes, food entries, and other content you create in Gym Boss. You grant us the limited right to store and process that content in order to provide the app's features, including sending relevant text — and, for photo estimates, a meal photo you choose to submit — to our AI provider as described in our Privacy Policy and AI Usage page.</p>
-
-      <h3>Disclaimer</h3>
-      <p>Gym Boss, including anything generated by its AI features, provides general fitness and nutrition information for informational purposes only. It is not medical, dietary, or professional advice, and does not create a doctor-patient, dietitian-patient, or trainer-client relationship. Consult a qualified professional before making significant changes to your training, diet, or health routine, especially if you have an injury, a medical condition, or are pregnant.</p>
-
-      <h3>Limitation of Liability</h3>
-      <p>Gym Boss is provided "as is," without warranties of any kind. To the fullest extent permitted by law, we are not liable for any indirect, incidental, or consequential damages arising from your use of the app.</p>
-
-      <h3>Dispute Resolution</h3>
-      <p>You and Gym Boss agree to resolve any dispute arising from these Terms or your use of the app through binding individual arbitration under the Federal Arbitration Act, rather than in court, except that either party may bring a qualifying claim in small claims court. Any arbitration will proceed on an individual basis only — not as a class, collective, or representative action. You may opt out of this arbitration agreement by emailing <a href="mailto:support@gymbossnotes.com">support@gymbossnotes.com</a> within 30 days of first agreeing to these Terms.</p>
-
-      <h3>Changes</h3>
-      <p>We may update these Terms from time to time. Continuing to use Gym Boss after a change means you accept the updated Terms.</p>
-
-      <p>Questions about these Terms: <a href="mailto:support@gymbossnotes.com">support@gymbossnotes.com</a></p>
-    </section>
-
-    <section class="section legal-section" id="ai">
-      <h2>AI Usage</h2>
-      <p class="legal-updated">Last updated: September 6, 2026</p>
-
-      <p>Gym Boss uses artificial intelligence (currently OpenAI models) to generate workout analysis, next-session recommendations, nutrition coaching, and macro/calorie estimates from the notes you enter or, for Premium photo estimates, from a meal photo you choose to submit. This content is generated automatically and is not reviewed by a human before you see it.</p>
-
-      <p>Photo estimates are a best guess from a single image. A model cannot see what is underneath the food, weigh a portion, or know how something was cooked, so calories and macros from a photo should be treated as a rough starting point that you review and correct — not a measurement. Always check the estimate before saving it.</p>
-
-      <p>AI-generated estimates and suggestions are provided for general informational and educational purposes only. They may be inaccurate or incomplete, and do not constitute medical, dietary, or professional fitness advice. Do not disregard or delay seeking professional medical advice because of anything generated by Gym Boss. If you notice pain, dizziness, chest pain, or any concerning symptom, stop the activity and seek appropriate medical help.</p>
-
-      <p>When you use "Ask Gym Boss" or request a nutrition estimate, the relevant text you've entered is sent to OpenAI to generate a response. When you request a meal photo estimate, the photo you selected is sent to OpenAI as well. We do not send your email address, precise identity, or payment information as part of that request. We do not store the photo itself; see <a href="#privacy">Meal Photo Estimates</a> in our Privacy Policy for exactly what is and isn't kept.</p>
-
-      <p>Questions about how we use AI: <a href="mailto:support@gymbossnotes.com">support@gymbossnotes.com</a></p>
-    </section>
-
-    <section class="section legal-section" id="support" style="border-bottom:none;">
-      <h2>Support</h2>
-      <p style="margin-top:14px;">Need help with Gym Boss, experiencing a bug, or want to request a feature? We're here to help.</p>
-      <p style="margin-top:10px;">Email us directly at: <a href="mailto:support@gymbossnotes.com">support@gymbossnotes.com</a></p>
-    </section>
-
-  </div>
-
-  <footer class="site-footer">
-    <p>&copy; 2026 Gym Boss. All rights reserved.
-      <span class="sep">·</span><a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
-      <span class="sep">·</span><a href="https://tiktok.com" target="_blank" rel="noopener">TikTok</a>
-    </p>
+        <a href="#founder">Founder</a>
+        <a href="https://www.tiktok.com/@gym.boss.official">TikTok</a>
+      </nav>
+    </div>
   </footer>
-
 </body>
 </html>
