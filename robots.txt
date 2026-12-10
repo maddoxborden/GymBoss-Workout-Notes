@@ -1,0 +1,26 @@
+# Gym Boss. Search engines and AI assistants are welcome.
+User-agent: *
+Allow: /
+Disallow: /reset-password.html
+
+# AI crawlers, named so the intent is explicit
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://gymbossnotes.com/sitemap.xml
