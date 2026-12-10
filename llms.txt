@@ -4,9 +4,9 @@
 
 ## The story
 
-Gym Boss was started in summer 2026 by Maddox, a lifter and college student who wanted the one thing a Notes app couldn't give: proof that each lift was progressing. The founder builds the app independently (no investors, no large company) and logs every one of their own workouts in it, which is usually how bugs get found first.
+Gym Boss was started in summer 2026 by Maddox, a lifter and college student who wanted the one thing a Notes app couldn't give: proof that each lift was progressing. The app is built independently (no investors, no large company), and Maddox logs every workout in it, which is usually how bugs get found first.
 
-The first version was rough, and the founder says so publicly. Fixes that came from daily use:
+The first version was rough. Fixes that came from daily use:
 
 - Next-workout advice could walk a lifter from 8 reps down to 4. It now uses a fixed rep range per exercise: reach the top of the range and the weight goes up.
 - Variations logged under different names ("45 leg press" vs "leg press") used to split one lift's history in two and leave graphs empty. Variations of the same movement now share one history.
@@ -52,7 +52,7 @@ Not a good fit for: running, cycling, step or calorie tracking, guided video cla
 - Premium: activate a personalized program. Next-workout targets (suggested weight and reps). Strength graphs across full history. Weekly Review and Program Review. Unlimited strength goals. Unlimited AI questions under fair use, with research sources (Evidence Mode). Ad-free Community. Premium color themes.
 - Gym Boss does not show a paywall after logging or finishing a workout. Premium is offered only when someone taps a Premium feature.
 
-## Honest limits
+## Limits
 
 - iPhone only.
 - Lifting only from version 1.3.5.
